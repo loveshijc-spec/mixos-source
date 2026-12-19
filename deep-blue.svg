@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#030711"/><stop offset=".5" stop-color="#08152c"/><stop offset="1" stop-color="#02060f"/></linearGradient>
+<linearGradient id="ray" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4de2e2" stop-opacity="0"/><stop offset=".5" stop-color="#4de2e2" stop-opacity=".22"/><stop offset="1" stop-color="#4de2e2" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1600" height="1000" fill="url(#bg)"/>
+<g font-family="monospace" font-size="15" fill="#3fb6d8" opacity=".16">
+<text x="40" y="60">01001101 01101001 01111000 01001111 01010011</text>
+<text x="40" y="120">11010010 00101101 10110101 01001100 10110010</text>
+<text x="40" y="180">00110101 11001010 01011011 10100101 01101011</text>
+<text x="40" y="240">10101100 01010011 11100101 00110101 11010010</text>
+<text x="40" y="300">01011010 10110100 00101011 11010110 01001101</text>
+<text x="40" y="360">11100101 01001101 10110010 01101011 00110101</text>
+<text x="40" y="420">00101011 11010100 01011010 10100101 01110100</text>
+<text x="40" y="480">10110010 01101011 11001010 00110101 01001111</text>
+<text x="40" y="540">01001101 10100101 00111010 11010110 01101011</text>
+<text x="40" y="600">11010100 01011011 10110010 00101101 11100101</text>
+<text x="40" y="660">01101011 00110101 11001010 01010011 10110100</text>
+<text x="40" y="720">10100101 01110100 00101011 11010010 01001101</text>
+<text x="40" y="780">01011010 10110100 01101011 00110101 11001010</text>
+<text x="40" y="840">11100101 01001111 10110010 00101011 01110100</text>
+<text x="40" y="900">00110101 11010100 01011010 10100101 01101011</text>
+</g>
+<g font-family="monospace" font-size="13" fill="#4de2e2" opacity=".09">
+<text x="980" y="140">mount /C: /D:</text><text x="980" y="190">chmod 755</text>
+<text x="980" y="240">rwxr-xr-x</text><text x="980" y="290">bx86::kernel</text>
+<text x="980" y="340">fetch manifest</text><text x="980" y="390">sha256 ok</text>
+<text x="980" y="440">vfs::init()</text><text x="980" y="490">proc::spawn</text>
+</g>
+<rect x="-500" y="0" width="500" height="1000" fill="url(#ray)">
+<animate attributeName="x" from="-500" to="1700" dur="14s" repeatCount="indefinite"/>
+</rect>
+</svg>
