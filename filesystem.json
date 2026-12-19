@@ -1,0 +1,78 @@
+{
+  "/": {
+    "type": "dir", "owner": "root", "group": "root", "mode": "rwxr-xr-x",
+    "mtime": "2026-12-18T00:00:00Z",
+    "children": {
+      "C:": {
+        "type": "dir", "owner": "root", "group": "root", "mode": "rwxr-xr-x",
+        "mtime": "2026-12-16T09:12:00Z",
+        "children": {
+          "System": {
+            "type": "dir", "owner": "root", "group": "root", "mode": "rwxr-xr-x",
+            "mtime": "2026-12-16T09:12:00Z",
+            "children": {
+              "kernel.sys": {"type":"file","owner":"root","group":"root","mode":"rwxr--r--","size":48211,"mtime":"2026-12-16T09:12:00Z","content":"BX86 kernel image"},
+              "commands.cfg": {"type":"file","owner":"root","group":"root","mode":"rw-r--r--","size":8240,"mtime":"2026-12-17T21:40:00Z"},
+              "boot.log": {"type":"file","owner":"root","group":"root","mode":"rw-r--r--","size":1204,"mtime":"2026-12-18T08:03:11Z"}
+            }
+          },
+          "Users": {
+            "type": "dir", "owner": "root", "group": "root", "mode": "rwxr-xr-x",
+            "mtime": "2026-12-18T08:01:00Z",
+            "children": {
+              "Public": {
+                "type":"dir","owner":"root","group":"users","mode":"rwxr-xr-x","mtime":"2026-12-15T14:00:00Z",
+                "children": {
+                  "readme.txt": {"type":"file","owner":"root","group":"users","mode":"rw-r--r--","size":318,"mtime":"2026-12-15T14:00:00Z","content":"MixOS 2026.12.18\n一切皆文件。"}
+                }
+              }
+            }
+          },
+          "Programs": {
+            "type":"dir","owner":"root","group":"root","mode":"rwxr-xr-x","mtime":"2026-12-14T11:30:00Z",
+            "children": {
+              "terminal.app": {"type":"file","owner":"root","group":"root","mode":"rwxr-xr-x","size":9210,"mtime":"2026-12-14T11:30:00Z"},
+              "assistant.app": {"type":"file","owner":"root","group":"root","mode":"rwxr-xr-x","size":15002,"mtime":"2026-12-17T19:02:00Z"}
+            }
+          }
+        }
+      },
+      "D:": {
+        "type": "dir", "owner": "root", "group": "root", "mode": "rwxr-xr-x",
+        "mtime": "2026-12-17T18:44:00Z",
+        "children": {
+          "桌面散落": {
+            "type":"dir","owner":"user","group":"users","mode":"rwxr-xr-x","mtime":"2026-12-17T18:44:00Z",
+            "children": {
+              "截图_2026-12-17.png": {"type":"file","owner":"user","group":"users","mode":"rw-r--r--","size":182044,"mtime":"2026-12-17T18:44:00Z"},
+              "临时文件夹": {"type":"dir","owner":"user","group":"users","mode":"rwxr-xr-x","mtime":"2026-12-13T10:05:00Z","children":{}},
+              "notes.txt": {"type":"file","owner":"user","group":"users","mode":"rw-r--r--","size":97,"mtime":"2026-12-11T22:18:00Z","content":"权限模型：owner/group/other"}
+            }
+          },
+          "Recycle": {
+            "type":"dir","owner":"user","group":"users","mode":"rwxr-xr-x","mtime":"2026-12-10T08:00:00Z",
+            "children": {
+              "old_config.bak": {"type":"file","owner":"user","group":"users","mode":"rw-r--r--","size":2048,"mtime":"2026-12-10T08:00:00Z"},
+              "draft_v1.txt": {"type":"file","owner":"user","group":"users","mode":"rw-r--r--","size":512,"mtime":"2026-12-09T16:20:00Z"}
+            }
+          },
+          "Repo": {
+            "type":"dir","owner":"user","group":"users","mode":"rwxr-xr-x","mtime":"2026-12-18T07:55:00Z",
+            "children": {
+              "mixos.data.json": {"type":"file","owner":"user","group":"users","mode":"rw-rw-r--","size":31280,"mtime":"2026-12-18T07:55:00Z"}
+            }
+          }
+        }
+      },
+      "etc": {
+        "type":"dir","owner":"root","group":"root","mode":"rwxr-xr-x","mtime":"2026-12-16T09:12:00Z",
+        "children": {
+          "passwd": {"type":"file","owner":"root","group":"root","mode":"rw-r--r--","size":412,"mtime":"2026-12-16T09:12:00Z"},
+          "group": {"type":"file","owner":"root","group":"root","mode":"rw-r--r--","size":186,"mtime":"2026-12-16T09:12:00Z"},
+          "hostname": {"type":"file","owner":"root","group":"root","mode":"rw-r--r--","size":8,"mtime":"2026-12-16T09:12:00Z","content":"mixos\n"}
+        }
+      },
+      "tmp": {"type":"dir","owner":"root","group":"root","mode":"rwxrwxrwt","mtime":"2026-12-18T08:00:00Z","children":{}}
+    }
+  }
+}

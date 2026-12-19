@@ -1,0 +1,69 @@
+{
+  "version": "2026.12.18.2",
+  "generated": "2026-12-19T03:40:29.775579Z",
+  "modules": [
+    {
+      "name": "commands",
+      "url": "commands.json",
+      "size": 4227,
+      "sha256": "6b9b915351a5b052b1b00923ba34f3edcd0ea501e03a4c444b2b477a48305284",
+      "type": "json"
+    },
+    {
+      "name": "filesystem",
+      "url": "filesystem.json",
+      "size": 4324,
+      "sha256": "e2b25a6fb1bf321a0663503e59e755d1ee68e82d471dd8ffc849da58c3deabf8",
+      "type": "json"
+    },
+    {
+      "name": "apps",
+      "url": "apps.json",
+      "size": 1096,
+      "sha256": "a70c890ba3100d6252ca144dbc6d3affe4257835cd16d46472c1582e0c727602",
+      "type": "json"
+    },
+    {
+      "name": "i18n",
+      "url": "i18n.json",
+      "size": 987,
+      "sha256": "978ae8968c633be000c5bfefb2a15d7bc4cf0ab2231850e3f1613ff87e6bc066",
+      "type": "json"
+    },
+    {
+      "name": "license",
+      "url": "license.json",
+      "size": 2721,
+      "sha256": "27c6f3f6409cb8b1a59344e0b63698325c847e3519896d93ca724ef3e5df07e4",
+      "type": "json"
+    },
+    {
+      "name": "wallpapers",
+      "url": "wallpapers/index.json",
+      "size": 299,
+      "sha256": "ed54cc657cfc67b596639d53ce4d922373a3775cfc0dccebb690dbdd5d2ee1e5",
+      "type": "json"
+    },
+    {
+      "name": "wp.deep-blue",
+      "url": "wallpapers/deep-blue.svg",
+      "size": 2326,
+      "sha256": "6e2bb058cd47a12ca31c8ef44bd556b09c806c73442ad8d2fffadb973234ba1b",
+      "type": "text"
+    },
+    {
+      "name": "wp.code-grid",
+      "url": "wallpapers/code-grid.svg",
+      "size": 1251,
+      "sha256": "0c7e296eac262567c4d3c0f00d1fb1076b3c567a9a30acf285ed69464c3a2363",
+      "type": "text"
+    },
+    {
+      "name": "wp.cyan-ray",
+      "url": "wallpapers/cyan-ray.svg",
+      "size": 1185,
+      "sha256": "56e5bdd331487b38e6dda4b78919c714575a566d483b4e14b1c90bd8dd4b5e78",
+      "type": "text"
+    }
+  ]
+}

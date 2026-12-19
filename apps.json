@@ -1,0 +1,35 @@
+{
+  "apps": [
+    {"name":"终端","icon":"▤","window":{"w":420,"h":260}},
+    {"name":"文件管理器","icon":"▣","window":{"w":460,"h":300}},
+    {"name":"设置","icon":"⚙","window":{"w":380,"h":260}},
+    {"name":"文本编辑器","icon":"▧","window":{"w":420,"h":300}},
+    {"name":"内置助手","icon":"◈","window":{"w":340,"h":400}},
+    {"name":"回收站","icon":"▽","window":{"w":380,"h":240}},
+    {"name":"通知中心","icon":"◇","window":{"w":300,"h":260}},
+    {"name":"帮助文档","icon":"?","window":{"w":400,"h":300}}
+  ],
+  "associations": {
+    ".txt": "文本编辑器",
+    ".json": "文本编辑器",
+    ".png": "文件管理器",
+    ".svg": "文件管理器"
+  },
+  "windows": {
+    "defaultSize": {"w":380,"h":260},
+    "offsetStep": {"x":26,"y":22},
+    "snap": true,
+    "minToTaskbar": true
+  },
+  "startMenu": {
+    "groups": ["应用","系统"],
+    "recent": ["终端","文件管理器","设置"],
+    "searchCommands": true
+  },
+  "desktop": {
+    "iconGrid": 96,
+    "topbar": "GNOME",
+    "bottombar": "KDE",
+    "readyAnimation": true
+  }
+}

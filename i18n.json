@@ -1,0 +1,34 @@
+{
+  "zh": {
+    "offline": "离线安装模式",
+    "ready": "系统就绪",
+    "no_source": "软件源不可达，已回退内置数据",
+    "help": "帮助",
+    "not_found": "未找到指令",
+    "did_you_mean": "你是不是想说",
+    "permission_denied": "权限不足",
+    "installed": "已安装",
+    "source": "软件源",
+    "user": "用户",
+    "mode": "模式",
+    "shutdown": "正在关机",
+    "update_ok": "已是最新版本",
+    "update_new": "发现新版本"
+  },
+  "en": {
+    "offline": "Offline install",
+    "ready": "System ready",
+    "no_source": "Source unreachable, falling back to builtin data",
+    "help": "Help",
+    "not_found": "Command not found",
+    "did_you_mean": "Did you mean",
+    "permission_denied": "Permission denied",
+    "installed": "Installed",
+    "source": "Repository",
+    "user": "User",
+    "mode": "Mode",
+    "shutdown": "Shutting down",
+    "update_ok": "Up to date",
+    "update_new": "New version available"
+  }
+}
